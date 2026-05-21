@@ -1,0 +1,10 @@
+images: null
+classes: null
+mode: detect
+pose_cfg: null
+python: null
+app: autoLabel/X-AnyLabeling/anylabeling/app_auto.py
+work_dir: .x-anylabeling-auto-work
+no_skip_empty_files: false
+extra_app_args: []
+cleanup_only: false

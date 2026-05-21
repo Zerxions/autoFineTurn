@@ -1,0 +1,24 @@
+input: images
+output: datasets/yolo_dataset
+train_ratio: 0.7
+seed: 42
+operation: move
+preserve_relative_paths: true
+missing_label_policy: create_empty
+cleanup_source_dirs: true
+use_date_subdir: true
+date_subdir: auto
+date_format: "%Y%m%d"
+overwrite: false
+write_data_yaml: true
+classes: null
+classes_source: autoLabel/configs/onnx_inference.yaml
+label_extension: .txt
+image_extensions:
+  - .jpg
+  - .jpeg
+  - .png
+  - .bmp
+  - .webp
+  - .tif
+  - .tiff

@@ -1,0 +1,21 @@
+model_name: yolo26
+model_path: autoLabel/onnx/models/best.onnx
+
+image_size:
+  width: 960
+  height: 544
+
+classes:
+  - Pedestrian
+  - Vehicle
+  - Airliner
+  - Bird
+  - Drone
+  - Fighter
+  - Helicopter
+  - Balloon
+  - Transport
+  - LandingGear
+
+score_threshold: 0.25
+iou_threshold: 0.45

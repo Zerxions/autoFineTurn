@@ -1,0 +1,63 @@
+# autoFineTurn skill runtime requirements.
+# Use inside the sam3 conda environment:
+#   conda activate sam3
+#   python -m pip install -r requirements.txt
+#
+# PyTorch CUDA wheels. Keep this aligned with the local SAM3 README.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Local packages copied into this project.
+-e ./autoLabel/sam3
+-e ./autoLabel/X-AnyLabeling
+
+# Core numeric and vision stack.
+numpy>=1.26,<2
+opencv-contrib-python-headless>=4.7.0.72
+pillow>=7.1.2
+pillow-heif>=0.18.0
+PyYAML
+scipy>=1.4.1
+tqdm>=4.64.0
+
+# GPU inference and training.
+torch==2.10.0
+torchvision
+onnx>=1.15.0
+onnxruntime-gpu>=1.18.1
+ultralytics
+
+# SAM3 runtime dependencies.
+timm>=1.0.17
+ftfy==6.1.1
+regex
+einops
+iopath>=0.1.10
+typing_extensions
+huggingface_hub
+scikit-image
+scikit-learn
+
+# X-AnyLabeling UI and conversion dependencies.
+natsort>=8.1.0
+PyQt6>=6.6.0,<6.10.0; sys_platform == "linux"
+PyQt6>=6.6.0; sys_platform != "linux"
+PyQt6-WebEngine>=6.6.0,<6.10.0; sys_platform == "linux"
+PyQt6-WebEngine>=6.6.0; sys_platform != "linux"
+qimage2ndarray>=1.10.0
+lapx>=0.5.5
+importlib_metadata
+json_repair
+jsonlines
+markdown
+openai
+psutil
+pyclipper
+six
+shapely
+termcolor
+tokenizers
+requests
+darkdetect>=0.8.0
+matplotlib
+pandas
+pycocotools
